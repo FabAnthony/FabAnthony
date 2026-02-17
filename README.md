@@ -48,4 +48,4 @@ I’m currently exploring **AI-driven automation**, especially how **agentic AI*
 ## Contact
 - **Email:** olusinanthony@gmail.com
 
-<img width="468" height="645" alt="image" src="https://github.com/user-attachments/assets/f8f68b9f-4cca-498a-8327-9d37b7b25312" />
+
